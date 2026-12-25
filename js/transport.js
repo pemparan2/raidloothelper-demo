@@ -1,7 +1,7 @@
 // Demo sin servidor: reemplaza a public/js/transport.js y ejecuta la misma lógica dentro del navegador.
 // Parte del grupo que venía guardado (seed.json) y guarda los cambios solo en el navegador de quien la visita.
 import { createApi } from '../lib/api.js';
-import { RULESETS } from '../lib/blizzard.js';
+import { ApiError, RULESETS } from '../lib/blizzard.js';
 import seed from '../data/seed.json' with { type: 'json' };
 import { h } from './ui.js';
 
@@ -20,15 +20,21 @@ const store = {
   },
 };
 
-/** En lugar de la API de Blizzard, responde con la última lectura guardada de cada personaje. */
-const last = (slug) => seed.data.scans[slug]?.[0] ?? { active: null, other: null, gear: null };
+/** En lugar de la API de Blizzard, responde con la lectura guardada de cada personaje. El resto de la guild se descarga recién al necesitarlo. */
+let others = null;
+async function last(slug) {
+  if (seed.data.scans[slug]) return seed.data.scans[slug][0];
+  others ??= fetch('data/guild-scans.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  try { return (await others)[slug] ?? { active: null, other: null, gear: null }; }
+  catch { others = null; throw new ApiError(502, 'No se pudo descargar el equipo de la guild. Revisa la conexión.'); }
+}
 const blizzard = {
   ready: true,
   forget() {},
   rulesets: async () => RULESETS,
   guild: async () => seed.guild,
-  talents: async (region, slug) => ({ active: last(slug).active, other: last(slug).other }),
-  character: async (region, slug) => { const { active, other, gear } = last(slug); return { seen: null, active, other, gear }; },
+  talents: async (region, slug) => { const { active, other } = await last(slug); return { active, other }; },
+  character: async (region, slug) => { const { active, other, gear } = await last(slug); return { seen: null, active, other, gear }; },
 };
 const api = createApi({ store, blizzard });
 
