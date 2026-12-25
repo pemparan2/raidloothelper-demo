@@ -1,0 +1,4962 @@
+{
+ "build": "1.60.1.71619",
+ "raids": [
+  {
+   "id": "barrow-deeps",
+   "name": "Barrow Deeps",
+   "size": 10,
+   "bosses": [
+    {
+     "id": 3491,
+     "name": "Chillhowl",
+     "icon": 132966,
+     "loot": [
+      278615,
+      18204,
+      278555,
+      278607,
+      278611,
+      278616,
+      278656,
+      278657,
+      278666,
+      279493,
+      277172
+     ]
+    },
+    {
+     "id": 3486,
+     "name": "Elder Tangleclaw",
+     "icon": 134296,
+     "loot": [
+      278668,
+      278962,
+      278669,
+      278947,
+      278958,
+      278959,
+      278960,
+      278961,
+      278963,
+      279497,
+      277175
+     ]
+    },
+    {
+     "id": 3484,
+     "name": "Amethrax",
+     "icon": 133351,
+     "loot": [
+      278921,
+      279494,
+      278662,
+      278614,
+      278658,
+      278663,
+      278914,
+      278918,
+      278919,
+      278920,
+      277179
+     ]
+    },
+    {
+     "id": 3489,
+     "name": "Khalith the Dreadspinner",
+     "icon": 136113,
+     "loot": [
+      278659,
+      278939,
+      278664,
+      278660,
+      278934,
+      278935,
+      278936,
+      278938,
+      278942,
+      279496,
+      277174
+     ]
+    },
+    {
+     "id": 3483,
+     "name": "Well of Sorrow",
+     "icon": 7816757,
+     "loot": [
+      278930,
+      278931,
+      278661,
+      278667,
+      278927,
+      278928,
+      278929,
+      278932,
+      278933,
+      279495,
+      277178
+     ]
+    },
+    {
+     "id": 3487,
+     "name": "Del'lynar Songwood",
+     "icon": 134377,
+     "loot": [
+      278940,
+      278665,
+      278671,
+      278937,
+      278941,
+      278943,
+      278945,
+      278971,
+      278975,
+      279499
+     ]
+    },
+    {
+     "id": 3485,
+     "name": "Ravus and Darlissa",
+     "icon": 132658,
+     "loot": [
+      278556,
+      279034,
+      278670,
+      278916,
+      278964,
+      278965,
+      278966,
+      278967,
+      278968,
+      278969,
+      279035,
+      279036,
+      279498
+     ]
+    },
+    {
+     "id": 3490,
+     "name": "Sonya Darkhallow",
+     "icon": 7816729,
+     "loot": [
+      269027,
+      278957,
+      278976,
+      278977,
+      278979,
+      278980,
+      278981,
+      279037,
+      279038,
+      279039,
+      279503,
+      276786,
+      278978,
+      278944
+     ]
+    },
+    {
+     "id": 3488,
+     "name": "Umbrinoth",
+     "icon": 134338,
+     "loot": [
+      278913,
+      278924,
+      278926,
+      278946,
+      278951,
+      278970,
+      278973,
+      278985,
+      278986,
+      278988,
+      278917,
+      278608,
+      278948,
+      278923,
+      278990,
+      278972,
+      278987,
+      280573,
+      278678,
+      278925,
+      278655,
+      278922,
+      278956,
+      278613,
+      278915,
+      278685,
+      278989,
+      278974
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hyjal-summit",
+   "name": "Hyjal Summit",
+   "size": 20,
+   "bosses": [
+    {
+     "id": 3337,
+     "name": "Bandalar",
+     "icon": 7957629,
+     "loot": [
+      278203,
+      278204,
+      278212,
+      278215,
+      18202,
+      278202,
+      278205,
+      278206,
+      278207,
+      278208,
+      278209,
+      278210,
+      278211,
+      278213,
+      278214,
+      278496,
+      278509,
+      278513,
+      278519
+     ]
+    },
+    {
+     "id": 3344,
+     "name": "Ancient of Decay",
+     "icon": 7957675,
+     "loot": [
+      278240,
+      278247,
+      278511,
+      279485,
+      272403,
+      278216,
+      278217,
+      278236,
+      278237,
+      278238,
+      278239,
+      278248,
+      278250,
+      278251,
+      278253,
+      278270,
+      278271,
+      278497,
+      279484,
+      279486
+     ]
+    },
+    {
+     "id": 3338,
+     "name": "Old Gloomlurker",
+     "icon": 132848,
+     "loot": [
+      278416,
+      278420,
+      278422,
+      278508,
+      278226,
+      278227,
+      278413,
+      278414,
+      278417,
+      278418,
+      278419,
+      278421,
+      278424,
+      278425,
+      278426,
+      278503,
+      278510,
+      278514
+     ]
+    },
+    {
+     "id": 3345,
+     "name": "Gharalis the Abyssal",
+     "icon": 136155,
+     "loot": [
+      278228,
+      278430,
+      278428,
+      278431,
+      278432,
+      278433,
+      278434,
+      278435,
+      278436,
+      278438,
+      278439,
+      278440,
+      278442,
+      278504,
+      278545,
+      279491,
+      279492,
+      280206
+     ]
+    },
+    {
+     "id": 3346,
+     "name": "Kathris the Haunted",
+     "icon": 133291,
+     "loot": [
+      278453,
+      279028,
+      278229,
+      278445,
+      278449,
+      278450,
+      278463,
+      278474,
+      278505,
+      279029,
+      279030
+     ]
+    },
+    {
+     "id": 3339,
+     "name": "Time-Lost Battalion",
+     "icon": 7583589,
+     "loot": [
+      278255,
+      278256,
+      278263,
+      278268,
+      278218,
+      278254,
+      278257,
+      278258,
+      278259,
+      278260,
+      278264,
+      278266,
+      278267,
+      278269,
+      278498,
+      278520,
+      278526,
+      278539,
+      279489
+     ]
+    },
+    {
+     "id": 3340,
+     "name": "Sylvestris Dusksong",
+     "icon": 7816732,
+     "loot": [
+      278272,
+      278537,
+      18203,
+      278219,
+      278220,
+      278273,
+      278274,
+      278275,
+      278277,
+      278278,
+      278280,
+      278294,
+      278295,
+      278296,
+      278297,
+      278298,
+      278499,
+      278546,
+      278547
+     ]
+    },
+    {
+     "id": 3341,
+     "name": "Anara Chillwind",
+     "icon": 236151,
+     "loot": [
+      278304,
+      278311,
+      278221,
+      278299,
+      278300,
+      278301,
+      278302,
+      278303,
+      278305,
+      278306,
+      278307,
+      278308,
+      278309,
+      278310,
+      278500,
+      278524,
+      278538,
+      278540,
+      279487
+     ]
+    },
+    {
+     "id": 3342,
+     "name": "Elder Minderel",
+     "icon": 7957558,
+     "loot": [
+      278222,
+      278223,
+      278312,
+      278313,
+      278314,
+      278315,
+      278316,
+      278317,
+      278318,
+      278319,
+      278320,
+      278321,
+      278322,
+      278323,
+      278480,
+      278501,
+      278541,
+      278542,
+      278544
+     ]
+    },
+    {
+     "id": 3343,
+     "name": "Tracker Stillwind",
+     "icon": 7957676,
+     "loot": [
+      278224,
+      278389,
+      278390,
+      278393,
+      278410,
+      278412,
+      278451,
+      278502,
+      279040,
+      279041,
+      279042,
+      16665
+     ]
+    },
+    {
+     "id": 3347,
+     "name": "Council of Thorns",
+     "icon": 133753,
+     "loot": [
+      278392,
+      278407,
+      278409,
+      278411,
+      278443,
+      278446,
+      278447,
+      278454,
+      278455,
+      278456,
+      278457,
+      278458,
+      278459,
+      278460,
+      278506,
+      278522,
+      279488,
+      279490,
+      278408
+     ]
+    },
+    {
+     "id": 3348,
+     "name": "Nythus the Dreambound",
+     "icon": 133383,
+     "loot": [
+      266151,
+      278394,
+      278395,
+      278405,
+      278408,
+      278429,
+      278441,
+      278444,
+      278448,
+      278452,
+      278461,
+      278464,
+      278473,
+      278475,
+      278476,
+      278507
+     ]
+    },
+    {
+     "id": 3349,
+     "name": "The Wild King",
+     "icon": 7813852,
+     "loot": [
+      278427,
+      278477,
+      278478,
+      278481,
+      278486,
+      278487,
+      278488,
+      278495,
+      279024,
+      279025,
+      279026,
+      279482,
+      280205,
+      280207,
+      280208,
+      280209,
+      280210,
+      280211,
+      280212,
+      280213,
+      280603,
+      291869
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onyxias-lair",
+   "name": "Onyxia's Lair",
+   "size": 40,
+   "bosses": [
+    {
+     "id": 1084,
+     "name": "Onyxia",
+     "icon": 134153,
+     "loot": [
+      279031,
+      279032,
+      279033,
+      278552,
+      17064,
+      17067,
+      278548,
+      278549,
+      278553,
+      17068,
+      17075,
+      17078,
+      18205,
+      18813,
+      228162,
+      228165,
+      228166,
+      278550,
+      278551,
+      279047,
+      18422,
+      18423,
+      18705,
+      17413,
+      13013,
+      10252,
+      17966,
+      17963
+     ]
+    }
+   ]
+  }
+ ],
+ "items": {
+  "10252": {
+   "id": 10252,
+   "name": "Master's Leggings",
+   "quality": 2,
+   "ilvl": 64,
+   "slot": "legs",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 134589
+  },
+  "13013": {
+   "id": 13013,
+   "name": "Elder Wizard's Mantle",
+   "quality": 3,
+   "ilvl": 56,
+   "slot": "shoulder",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 135045
+  },
+  "16665": {
+   "id": 16665,
+   "name": "Tome of Tranquilizing Shot",
+   "quality": 2,
+   "ilvl": 60,
+   "slot": null,
+   "kind": "9.0",
+   "classes": 4,
+   "icon": 133743
+  },
+  "17064": {
+   "id": 17064,
+   "name": "Shard of the Scale",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 134317
+  },
+  "17067": {
+   "id": 17067,
+   "name": "Ancient Cornerstone Grimoire",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "offhand",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133739
+  },
+  "17068": {
+   "id": 17068,
+   "name": "Deathbringer",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.0",
+   "classes": 79,
+   "icon": 132400
+  },
+  "17075": {
+   "id": 17075,
+   "name": "Vis'kag the Bloodletter",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.7",
+   "classes": 399,
+   "icon": 135316
+  },
+  "17078": {
+   "id": 17078,
+   "name": "Sapphiron Drape",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133768
+  },
+  "17413": {
+   "id": 17413,
+   "name": "Codex: Prayer of Fortitude",
+   "quality": 3,
+   "ilvl": 48,
+   "slot": null,
+   "kind": "9.0",
+   "classes": 16,
+   "icon": 133741
+  },
+  "17963": {
+   "id": 17963,
+   "name": "Green Sack of Gems",
+   "quality": 2,
+   "ilvl": 1,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 1503,
+   "icon": 133642
+  },
+  "17966": {
+   "id": 17966,
+   "name": "Onyxia Hide Backpack",
+   "quality": 2,
+   "ilvl": 55,
+   "slot": null,
+   "kind": "1.0",
+   "classes": 1503,
+   "icon": 133655
+  },
+  "18202": {
+   "id": 18202,
+   "name": "Eskhandar's Left Claw",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "offhand",
+   "kind": "2.13",
+   "classes": 1101,
+   "icon": 134297
+  },
+  "18203": {
+   "id": 18203,
+   "name": "Eskhandar's Right Claw",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.13",
+   "classes": 1101,
+   "icon": 134297
+  },
+  "18204": {
+   "id": 18204,
+   "name": "Eskhandar's Pelt",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133759
+  },
+  "18205": {
+   "id": 18205,
+   "name": "Eskhandar's Collar",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 132501
+  },
+  "18403": {
+   "id": 18403,
+   "name": "Dragonslayer's Signet",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133369
+  },
+  "18404": {
+   "id": 18404,
+   "name": "Onyxia Tooth Pendant",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133296
+  },
+  "18406": {
+   "id": 18406,
+   "name": "Onyxia Blood Talisman",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 136168
+  },
+  "18422": {
+   "id": 18422,
+   "name": "Head of Onyxia",
+   "quality": 4,
+   "ilvl": 60,
+   "slot": null,
+   "kind": "12.0",
+   "classes": 1503,
+   "icon": 134153,
+   "rewards": [
+    18406,
+    18403,
+    18404
+   ],
+   "faction": "HORDE"
+  },
+  "18423": {
+   "id": 18423,
+   "name": "Head of Onyxia",
+   "quality": 4,
+   "ilvl": 60,
+   "slot": null,
+   "kind": "12.0",
+   "classes": 1503,
+   "icon": 134153,
+   "rewards": [
+    18406,
+    18403,
+    18404
+   ],
+   "faction": "ALLIANCE"
+  },
+  "18705": {
+   "id": 18705,
+   "name": "Mature Black Dragon Sinew",
+   "quality": 4,
+   "ilvl": 71,
+   "slot": null,
+   "kind": "12.0",
+   "classes": 4,
+   "icon": 135894
+  },
+  "18813": {
+   "id": 18813,
+   "name": "Ring of Binding",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133355
+  },
+  "228162": {
+   "id": 228162,
+   "name": "Deceit",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.15",
+   "classes": 1501,
+   "icon": 135311
+  },
+  "228165": {
+   "id": 228165,
+   "name": "Dragonslayer's Javelin",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "2.16",
+   "classes": 13,
+   "icon": 135130
+  },
+  "228166": {
+   "id": 228166,
+   "name": "Key to the Kingdom",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.10",
+   "classes": 1493,
+   "icon": 237379
+  },
+  "266151": {
+   "id": 266151,
+   "name": "Twisted Bough of the World Tree",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "twohand",
+   "kind": "2.10",
+   "classes": 1104,
+   "icon": 7957679
+  },
+  "269027": {
+   "id": 269027,
+   "name": "Sonya's Darkened Glaive",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.7",
+   "classes": 399,
+   "icon": 7816729
+  },
+  "272403": {
+   "id": 272403,
+   "name": "Valiant's Waistguard",
+   "quality": 4,
+   "ilvl": 60,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 1,
+   "icon": 132522
+  },
+  "276786": {
+   "id": 276786,
+   "name": "Quel'Shalla, the Perfect Darkness",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.7",
+   "classes": 399,
+   "icon": 7816729
+  },
+  "277172": {
+   "id": 277172,
+   "name": "Corrupted Chillhowl Shard",
+   "quality": 3,
+   "ilvl": 1,
+   "slot": null,
+   "kind": "15.4",
+   "classes": 1503,
+   "icon": 237198
+  },
+  "277174": {
+   "id": 277174,
+   "name": "Corrupted Dreadspinner Shard",
+   "quality": 3,
+   "ilvl": 1,
+   "slot": null,
+   "kind": "15.4",
+   "classes": 1503,
+   "icon": 629707
+  },
+  "277175": {
+   "id": 277175,
+   "name": "Corrupted Tangleclaw Shard",
+   "quality": 3,
+   "ilvl": 1,
+   "slot": null,
+   "kind": "15.4",
+   "classes": 1503,
+   "icon": 466283
+  },
+  "277178": {
+   "id": 277178,
+   "name": "Corrupted Sorrowful Shard",
+   "quality": 3,
+   "ilvl": 1,
+   "slot": null,
+   "kind": "15.4",
+   "classes": 1503,
+   "icon": 237230
+  },
+  "277179": {
+   "id": 277179,
+   "name": "Corrupted Amethrax Shard",
+   "quality": 3,
+   "ilvl": 1,
+   "slot": null,
+   "kind": "15.4",
+   "classes": 1503,
+   "icon": 5931194
+  },
+  "278202": {
+   "id": 278202,
+   "name": "Dreampiercer",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.6",
+   "classes": 1031,
+   "icon": 7957673
+  },
+  "278203": {
+   "id": 278203,
+   "name": "Moonwoven Leggings",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "legs",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 134596
+  },
+  "278204": {
+   "id": 278204,
+   "name": "Wildkeeper's Cord",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "waist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132511
+  },
+  "278205": {
+   "id": 278205,
+   "name": "Longwatch Handguards",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132960
+  },
+  "278206": {
+   "id": 278206,
+   "name": "Dreamcaller's Visage",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132101
+  },
+  "278207": {
+   "id": 278207,
+   "name": "Ironoak Breastplate",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132746
+  },
+  "278208": {
+   "id": 278208,
+   "name": "Seed of Eternity",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 464030
+  },
+  "278209": {
+   "id": 278209,
+   "name": "Bandalar's Grasp",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.13",
+   "classes": 1101,
+   "icon": 7957629
+  },
+  "278210": {
+   "id": 278210,
+   "name": "Moonwake Bands",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "wrist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132606
+  },
+  "278211": {
+   "id": 278211,
+   "name": "Grovewalker Treads",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "feet",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132539
+  },
+  "278212": {
+   "id": 278212,
+   "name": "Mantle of the Greatstag",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "shoulder",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 135050
+  },
+  "278213": {
+   "id": 278213,
+   "name": "Stormroot Bindings",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "wrist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132601
+  },
+  "278214": {
+   "id": 278214,
+   "name": "Rootbreaker Boots",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "feet",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132583
+  },
+  "278215": {
+   "id": 278215,
+   "name": "Drape of the Black Thorn",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133753
+  },
+  "278216": {
+   "id": 278216,
+   "name": "Bulwark of Lost Seasons",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "offhand",
+   "kind": "4.6",
+   "classes": 67,
+   "icon": 7956963
+  },
+  "278217": {
+   "id": 278217,
+   "name": "Wyr'raendor, the Rotcleaver",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.1",
+   "classes": 71,
+   "icon": 7957675
+  },
+  "278218": {
+   "id": 278218,
+   "name": "Rumination",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.7",
+   "classes": 399,
+   "icon": 7957676
+  },
+  "278219": {
+   "id": 278219,
+   "name": "Featherstorm Longbow",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "2.2",
+   "classes": 13,
+   "icon": 7957680
+  },
+  "278220": {
+   "id": 278220,
+   "name": "Stormwraith's Talon",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.13",
+   "classes": 1101,
+   "icon": 7816732
+  },
+  "278221": {
+   "id": 278221,
+   "name": "Eventide Blade",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.7",
+   "classes": 399,
+   "icon": 7957676
+  },
+  "278222": {
+   "id": 278222,
+   "name": "Beastbreaker",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.4",
+   "classes": 1115,
+   "icon": 7957558
+  },
+  "278223": {
+   "id": 278223,
+   "name": "Fang of the Forlorn",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.15",
+   "classes": 1501,
+   "icon": 135689
+  },
+  "278224": {
+   "id": 278224,
+   "name": "Yjn'raathma, Sword of the Still Wind",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.7",
+   "classes": 399,
+   "icon": 7957676
+  },
+  "278226": {
+   "id": 278226,
+   "name": "Wand of Forgotten Wails",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "2.19",
+   "classes": 400,
+   "icon": 7956964
+  },
+  "278227": {
+   "id": 278227,
+   "name": "Dreadmire Hatchet",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.0",
+   "classes": 79,
+   "icon": 7957674
+  },
+  "278228": {
+   "id": 278228,
+   "name": "Halberd of Regret",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.6",
+   "classes": 1031,
+   "icon": 7957673
+  },
+  "278229": {
+   "id": 278229,
+   "name": "Soulrip Staff",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.10",
+   "classes": 1493,
+   "icon": 7957678
+  },
+  "278236": {
+   "id": 278236,
+   "name": "Robe of Withered Boughs",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132683
+  },
+  "278237": {
+   "id": 278237,
+   "name": "Mask of Festering Madness",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 133693
+  },
+  "278238": {
+   "id": 278238,
+   "name": "Thornrot Treads",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "feet",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132538
+  },
+  "278239": {
+   "id": 278239,
+   "name": "Grips of Fading Life",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132962
+  },
+  "278240": {
+   "id": 278240,
+   "name": "Rootbound Girdle",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132524
+  },
+  "278247": {
+   "id": 278247,
+   "name": "Hood of Twisted Renewal",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133074
+  },
+  "278248": {
+   "id": 278248,
+   "name": "Leggings of Forgotten Duty",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "legs",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 134589
+  },
+  "278250": {
+   "id": 278250,
+   "name": "Sporebloom Bracers",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "wrist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132611
+  },
+  "278251": {
+   "id": 278251,
+   "name": "Blightbark Hauberk",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132626
+  },
+  "278253": {
+   "id": 278253,
+   "name": "Fallen Grove Sabatons",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "feet",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132586
+  },
+  "278254": {
+   "id": 278254,
+   "name": "Footwraps of the Fallen Watch",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "feet",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132576
+  },
+  "278255": {
+   "id": 278255,
+   "name": "Echoesworn Brigandine",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "chest",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132741
+  },
+  "278256": {
+   "id": 278256,
+   "name": "Belt of Endless Marches",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "waist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 7699432
+  },
+  "278257": {
+   "id": 278257,
+   "name": "Spiritbound Wristguards",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "wrist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132605
+  },
+  "278258": {
+   "id": 278258,
+   "name": "Greathelm of the Colossus",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "head",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 133069
+  },
+  "278259": {
+   "id": 278259,
+   "name": "Phantom Commander Cloak",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7583589
+  },
+  "278260": {
+   "id": 278260,
+   "name": "Wraithfang Knives",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "2.16",
+   "classes": 13,
+   "icon": 135428
+  },
+  "278263": {
+   "id": 278263,
+   "name": "Spritewing Mantle",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "shoulder",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 135036
+  },
+  "278264": {
+   "id": 278264,
+   "name": "Vaelorian's Clutches",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132956
+  },
+  "278266": {
+   "id": 278266,
+   "name": "Legionstriders",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "feet",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132549
+  },
+  "278267": {
+   "id": 278267,
+   "name": "Legguards of the Last Stand",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "legs",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 134691
+  },
+  "278268": {
+   "id": 278268,
+   "name": "Girdle of Living Granite",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 7699050
+  },
+  "278269": {
+   "id": 278269,
+   "name": "Basaltus' Seal",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133379
+  },
+  "278270": {
+   "id": 278270,
+   "name": "Decayer's Drape",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7583598
+  },
+  "278271": {
+   "id": 278271,
+   "name": "Seed of Unreason",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133288
+  },
+  "278272": {
+   "id": 278272,
+   "name": "Belt of Restorative Gales",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "waist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7699040
+  },
+  "278273": {
+   "id": 278273,
+   "name": "Roostkeeper's Visage",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "head",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 133119
+  },
+  "278274": {
+   "id": 278274,
+   "name": "Summitrider Footpads",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132564
+  },
+  "278275": {
+   "id": 278275,
+   "name": "Cuirass of the Broken Oath",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "chest",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132627
+  },
+  "278277": {
+   "id": 278277,
+   "name": "Huntmaster's Gauntlets",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "hands",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132962
+  },
+  "278278": {
+   "id": 278278,
+   "name": "Libram of the Wild Sky",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "4.7",
+   "classes": 2,
+   "icon": 133734
+  },
+  "278280": {
+   "id": 278280,
+   "name": "Tempestwing Circlet",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "head",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133134
+  },
+  "278294": {
+   "id": 278294,
+   "name": "Dusksong Dungarees",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "legs",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 134588
+  },
+  "278295": {
+   "id": 278295,
+   "name": "Girdle of Soothing Winds",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "waist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132506
+  },
+  "278296": {
+   "id": 278296,
+   "name": "Aerieguard Breastplate",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "chest",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132749
+  },
+  "278297": {
+   "id": 278297,
+   "name": "Thundercrest Pauldrons",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "shoulder",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 135057
+  },
+  "278298": {
+   "id": 278298,
+   "name": "Skywarden Pendant",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133309
+  },
+  "278299": {
+   "id": 278299,
+   "name": "Robe of Veiled Stars",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 135021
+  },
+  "278300": {
+   "id": 278300,
+   "name": "Astral Bindings",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "wrist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132607
+  },
+  "278301": {
+   "id": 278301,
+   "name": "Phasewalkers",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "feet",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132571
+  },
+  "278302": {
+   "id": 278302,
+   "name": "Crown of the Crescent Hunt",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 133072
+  },
+  "278303": {
+   "id": 278303,
+   "name": "Shattering Star Girdle",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 7699244
+  },
+  "278304": {
+   "id": 278304,
+   "name": "Prism of Duality",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 236151
+  },
+  "278305": {
+   "id": 278305,
+   "name": "Wand of Pale Light",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "2.19",
+   "classes": 400,
+   "icon": 7956964
+  },
+  "278306": {
+   "id": 278306,
+   "name": "Moonstep Slippers",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "feet",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132560
+  },
+  "278307": {
+   "id": 278307,
+   "name": "Starshaper Vestments",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132655
+  },
+  "278308": {
+   "id": 278308,
+   "name": "Moonsplitter Cord",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "waist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 7583586
+  },
+  "278309": {
+   "id": 278309,
+   "name": "Starfall Leggings",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "legs",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 134626
+  },
+  "278310": {
+   "id": 278310,
+   "name": "Gauntlets of Lunar Resolve",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132964
+  },
+  "278311": {
+   "id": 278311,
+   "name": "Ring of Last Light",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133376
+  },
+  "278312": {
+   "id": 278312,
+   "name": "Frozen Shoulderpads",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "shoulder",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 135056
+  },
+  "278313": {
+   "id": 278313,
+   "name": "Cowl of Winter's Grace",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "head",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 133123
+  },
+  "278314": {
+   "id": 278314,
+   "name": "Chain of the Dark Elder",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "chest",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132629
+  },
+  "278315": {
+   "id": 278315,
+   "name": "Helm of the Unbreakable",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "head",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 133127
+  },
+  "278316": {
+   "id": 278316,
+   "name": "Froststride Sabatons",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "feet",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132588
+  },
+  "278317": {
+   "id": 278317,
+   "name": "Shroud of Vitality",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7699544
+  },
+  "278318": {
+   "id": 278318,
+   "name": "Headdress of Enduring Faith",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "head",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133125
+  },
+  "278319": {
+   "id": 278319,
+   "name": "Leggings of the White Summit",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "legs",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 134590
+  },
+  "278320": {
+   "id": 278320,
+   "name": "Waistband of Ala'ro",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "waist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132520
+  },
+  "278321": {
+   "id": 278321,
+   "name": "Snowdrift Bindings",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "wrist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132617
+  },
+  "278322": {
+   "id": 278322,
+   "name": "Bearclaw Bracers",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "wrist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 7699246
+  },
+  "278323": {
+   "id": 278323,
+   "name": "Great Bear's Mark",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133291
+  },
+  "278389": {
+   "id": 278389,
+   "name": "Wildweave Pants",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "legs",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 134587
+  },
+  "278390": {
+   "id": 278390,
+   "name": "Godhunter Grips",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132953
+  },
+  "278392": {
+   "id": 278392,
+   "name": "Grovemender's Cinch",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "waist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132512
+  },
+  "278393": {
+   "id": 278393,
+   "name": "Primeval Beast Girdle",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132501
+  },
+  "278394": {
+   "id": 278394,
+   "name": "Drake Root Pauldrons",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 135046
+  },
+  "278395": {
+   "id": 278395,
+   "name": "Band of the Bound Wyrm",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133383
+  },
+  "278405": {
+   "id": 278405,
+   "name": "Despair's End",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "offhand",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 136017
+  },
+  "278407": {
+   "id": 278407,
+   "name": "Gloves of Flourishing Grace",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "hands",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132940
+  },
+  "278408": {
+   "id": 278408,
+   "name": "Chaps of Faded Reverie",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "legs",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 134600
+  },
+  "278409": {
+   "id": 278409,
+   "name": "Ashleaf Treads",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132541
+  },
+  "278410": {
+   "id": 278410,
+   "name": "Spaulders of the King's Hunt",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "shoulder",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 135041
+  },
+  "278411": {
+   "id": 278411,
+   "name": "Legplates of Predatory Instinct",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "legs",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 134673
+  },
+  "278412": {
+   "id": 278412,
+   "name": "Cloak of the Unerring",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7699247
+  },
+  "278413": {
+   "id": 278413,
+   "name": "Mirewoven Mitts",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132950
+  },
+  "278414": {
+   "id": 278414,
+   "name": "Miststalker Leggings",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "legs",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 134585
+  },
+  "278416": {
+   "id": 278416,
+   "name": "Belt of Faded Steps",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "waist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 7672666
+  },
+  "278417": {
+   "id": 278417,
+   "name": "Helm of the Murkwatch",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132266
+  },
+  "278418": {
+   "id": 278418,
+   "name": "Suffocating Gauntlets",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132963
+  },
+  "278419": {
+   "id": 278419,
+   "name": "Old Gloomlurker Eye",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 132848
+  },
+  "278420": {
+   "id": 278420,
+   "name": "Robe of Unseen Whispers",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132680
+  },
+  "278421": {
+   "id": 278421,
+   "name": "Spaulders of Lost Paths",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "shoulder",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 135043
+  },
+  "278422": {
+   "id": 278422,
+   "name": "Gloomhide Chestguard",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132742
+  },
+  "278424": {
+   "id": 278424,
+   "name": "Girdle of the Drowned",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132516
+  },
+  "278425": {
+   "id": 278425,
+   "name": "Patient Terror Pauldrons",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "shoulder",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 135053
+  },
+  "278426": {
+   "id": 278426,
+   "name": "Gloomrunner's Ring",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133350
+  },
+  "278427": {
+   "id": 278427,
+   "name": "Worldspine Maul",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.5",
+   "classes": 1091,
+   "icon": 7957559
+  },
+  "278428": {
+   "id": 278428,
+   "name": "Cincture of Possession",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "waist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7672591
+  },
+  "278429": {
+   "id": 278429,
+   "name": "Dreambound Husk",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "chest",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132721
+  },
+  "278430": {
+   "id": 278430,
+   "name": "Rothide Handguards",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132949
+  },
+  "278431": {
+   "id": 278431,
+   "name": "Pauldrons of the Hollow God",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "shoulder",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 135045
+  },
+  "278432": {
+   "id": 278432,
+   "name": "Helm of the Empty Vessel",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "head",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 133111
+  },
+  "278433": {
+   "id": 278433,
+   "name": "Loop of Lingering Echoes",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133381
+  },
+  "278434": {
+   "id": 278434,
+   "name": "Specterskin Bracers",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "wrist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7699042
+  },
+  "278435": {
+   "id": 278435,
+   "name": "Bands of the Abyss",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "wrist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 7583588
+  },
+  "278436": {
+   "id": 278436,
+   "name": "Leggings of Borrowed Flesh",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "legs",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 134583
+  },
+  "278438": {
+   "id": 278438,
+   "name": "Soulwake Gauntlets",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "hands",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 133824
+  },
+  "278439": {
+   "id": 278439,
+   "name": "Monolith Sabatons",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "feet",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132590
+  },
+  "278440": {
+   "id": 278440,
+   "name": "Totem of The Undergrove",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "ranged",
+   "kind": "4.9",
+   "classes": 64,
+   "icon": 136019
+  },
+  "278441": {
+   "id": 278441,
+   "name": "Dreamless Sky Epaulets",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 135049
+  },
+  "278442": {
+   "id": 278442,
+   "name": "Sunken Spaulders",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "shoulder",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 135032
+  },
+  "278443": {
+   "id": 278443,
+   "name": "Leggings of Ancient Council",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "legs",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 134658
+  },
+  "278444": {
+   "id": 278444,
+   "name": "Boots of Emerald Lightning",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "feet",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132546
+  },
+  "278445": {
+   "id": 278445,
+   "name": "Vambraces of Bound Spirit",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "wrist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132618
+  },
+  "278446": {
+   "id": 278446,
+   "name": "Cloak of the Verdant Conclave",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133761
+  },
+  "278447": {
+   "id": 278447,
+   "name": "Sacred Glade Talwar",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.7",
+   "classes": 399,
+   "icon": 135347
+  },
+  "278448": {
+   "id": 278448,
+   "name": "Lucid Slumber Leggings",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "legs",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 134596
+  },
+  "278449": {
+   "id": 278449,
+   "name": "Tunic of the Restless",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "chest",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132718
+  },
+  "278450": {
+   "id": 278450,
+   "name": "Phantomspeaker Mask",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "head",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 133158
+  },
+  "278451": {
+   "id": 278451,
+   "name": "Crown of Vigilance",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "head",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 133121
+  },
+  "278452": {
+   "id": 278452,
+   "name": "Warplate of Burden",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "chest",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132747
+  },
+  "278453": {
+   "id": 278453,
+   "name": "Whisperchain Amulet",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133291
+  },
+  "278454": {
+   "id": 278454,
+   "name": "Astralthorn Dagger",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.15",
+   "classes": 1501,
+   "icon": 7957585
+  },
+  "278455": {
+   "id": 278455,
+   "name": "Footwraps of Serenity",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132562
+  },
+  "278456": {
+   "id": 278456,
+   "name": "Rootbinder's Boots",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132561
+  },
+  "278457": {
+   "id": 278457,
+   "name": "Starsong Circlet",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "head",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 133157
+  },
+  "278458": {
+   "id": 278458,
+   "name": "Bracers of Natural Order",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "wrist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132615
+  },
+  "278459": {
+   "id": 278459,
+   "name": "Direclaw Greaves",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132587
+  },
+  "278460": {
+   "id": 278460,
+   "name": "Idol of the Wild Court",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "4.8",
+   "classes": 1024,
+   "icon": 134914
+  },
+  "278461": {
+   "id": 278461,
+   "name": "Secare'alas, Edge of Shattering Skies",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.15",
+   "classes": 1501,
+   "icon": 135674
+  },
+  "278463": {
+   "id": 278463,
+   "name": "Shriekstep Slippers",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132567
+  },
+  "278464": {
+   "id": 278464,
+   "name": "Gloves of Bitter Service",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132955
+  },
+  "278473": {
+   "id": 278473,
+   "name": "Sky-Shorn Bracers",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "wrist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 7699434
+  },
+  "278474": {
+   "id": 278474,
+   "name": "Legplates of Mourning",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "legs",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 134679
+  },
+  "278475": {
+   "id": 278475,
+   "name": "Gorget of Remorse",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133299
+  },
+  "278476": {
+   "id": 278476,
+   "name": "Bark of the Scale",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 134217
+  },
+  "278477": {
+   "id": 278477,
+   "name": "Sorlandris, Branch of a Thousand Shapes",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.10",
+   "classes": 1493,
+   "icon": 7957678
+  },
+  "278478": {
+   "id": 278478,
+   "name": "Temerabor, Greatsword of Reckoning",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.8",
+   "classes": 7,
+   "icon": 7957677
+  },
+  "278480": {
+   "id": 278480,
+   "name": "Foreststalker Treads",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "feet",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132559
+  },
+  "278481": {
+   "id": 278481,
+   "name": "Final Bloom Spaulders",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 133827
+  },
+  "278486": {
+   "id": 278486,
+   "name": "Mortal King Legguards",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "legs",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 134681
+  },
+  "278487": {
+   "id": 278487,
+   "name": "Wild God's Favor",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 1045105
+  },
+  "278488": {
+   "id": 278488,
+   "name": "Thaloruun, Crown of the Wild King",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "head",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 7813852
+  },
+  "278495": {
+   "id": 278495,
+   "name": "King's Covenant",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133277
+  },
+  "278496": {
+   "id": 278496,
+   "name": "Starbreaker Gauntlets",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "hands",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132964
+  },
+  "278497": {
+   "id": 278497,
+   "name": "Cord of Ancient Burden",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "waist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 7699527
+  },
+  "278498": {
+   "id": 278498,
+   "name": "Astraea's Promise",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133373
+  },
+  "278499": {
+   "id": 278499,
+   "name": "Kindred Bands",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "wrist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 7672668
+  },
+  "278500": {
+   "id": 278500,
+   "name": "Convergence Plate",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "chest",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132745
+  },
+  "278501": {
+   "id": 278501,
+   "name": "Blackthorne Boots",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "feet",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132568
+  },
+  "278502": {
+   "id": 278502,
+   "name": "Stillwind's Bindings",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "wrist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132612
+  },
+  "278503": {
+   "id": 278503,
+   "name": "Boots of Hidden Tracks",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "feet",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132572
+  },
+  "278504": {
+   "id": 278504,
+   "name": "Gharalis' Nightmare",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 136155
+  },
+  "278505": {
+   "id": 278505,
+   "name": "Shackles of Lost Sisters",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "wrist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132610
+  },
+  "278506": {
+   "id": 278506,
+   "name": "Ring of Root and Star",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 134413
+  },
+  "278507": {
+   "id": 278507,
+   "name": "Dream Prison Shackles",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "wrist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132614
+  },
+  "278508": {
+   "id": 278508,
+   "name": "Last Seer's Handwraps",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132957
+  },
+  "278509": {
+   "id": 278509,
+   "name": "Vest of the Lightless Sky",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132717
+  },
+  "278510": {
+   "id": 278510,
+   "name": "Thunderwake Handguards",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132943
+  },
+  "278511": {
+   "id": 278511,
+   "name": "Kaldorei Resistance Leggings",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "legs",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 134586
+  },
+  "278513": {
+   "id": 278513,
+   "name": "Belt of Fallen Kingdoms",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132522
+  },
+  "278514": {
+   "id": 278514,
+   "name": "Shroud of Bygone Thrones",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7672669
+  },
+  "278519": {
+   "id": 278519,
+   "name": "Votive Ring",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133398
+  },
+  "278520": {
+   "id": 278520,
+   "name": "Moonscribe Trousers",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "legs",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 134606
+  },
+  "278522": {
+   "id": 278522,
+   "name": "Footpads of the Sisterhood",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132542
+  },
+  "278524": {
+   "id": 278524,
+   "name": "Moon Guard Warhelm",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 133145
+  },
+  "278526": {
+   "id": 278526,
+   "name": "Pauldrons of Zin-Azshari",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "shoulder",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 135052
+  },
+  "278537": {
+   "id": 278537,
+   "name": "Great-Horn Gauntlets",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "hands",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132965
+  },
+  "278538": {
+   "id": 278538,
+   "name": "Oath of Elune",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133298
+  },
+  "278539": {
+   "id": 278539,
+   "name": "Astral Veil",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7672594
+  },
+  "278540": {
+   "id": 278540,
+   "name": "Starlight Throwing Knives",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "2.16",
+   "classes": 13,
+   "icon": 135429
+  },
+  "278541": {
+   "id": 278541,
+   "name": "Vest of Unshackled Beasts",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "chest",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132642
+  },
+  "278542": {
+   "id": 278542,
+   "name": "Dreamsap Wristguards",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "wrist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132608
+  },
+  "278544": {
+   "id": 278544,
+   "name": "Wildfang Chainmail",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "chest",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132627
+  },
+  "278545": {
+   "id": 278545,
+   "name": "Dawnbloom Bracers",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "wrist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132602
+  },
+  "278546": {
+   "id": 278546,
+   "name": "Shockseed Amulet",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133303
+  },
+  "278547": {
+   "id": 278547,
+   "name": "Nighthunt Signet",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133370
+  },
+  "278548": {
+   "id": 278548,
+   "name": "Sash of the Broodmother",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "waist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132519
+  },
+  "278549": {
+   "id": 278549,
+   "name": "Bracers of Royal Authority",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "wrist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132613
+  },
+  "278550": {
+   "id": 278550,
+   "name": "Regent's Veil",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7699053
+  },
+  "278551": {
+   "id": 278551,
+   "name": "Matron's Call",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.4",
+   "classes": 1115,
+   "icon": 133483
+  },
+  "278552": {
+   "id": 278552,
+   "name": "Grips of Influence",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 7734215
+  },
+  "278553": {
+   "id": 278553,
+   "name": "Prestor's Stride",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "legs",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 7672673
+  },
+  "278555": {
+   "id": 278555,
+   "name": "Deepscar Knucklebreaker",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.4",
+   "classes": 1115,
+   "icon": 8095489
+  },
+  "278556": {
+   "id": 278556,
+   "name": "Sayaadstep Sandals",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132570
+  },
+  "278607": {
+   "id": 278607,
+   "name": "Auroral Epaulets",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "shoulder",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 135036
+  },
+  "278608": {
+   "id": 278608,
+   "name": "Demonhide Harness",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "chest",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132720
+  },
+  "278611": {
+   "id": 278611,
+   "name": "Legguards of Bitter Cold",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "legs",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 134667
+  },
+  "278613": {
+   "id": 278613,
+   "name": "Pit Lord Pauldrons",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 135051
+  },
+  "278614": {
+   "id": 278614,
+   "name": "Strataspike",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.6",
+   "classes": 1031,
+   "icon": 7816731
+  },
+  "278615": {
+   "id": 278615,
+   "name": "Crown of the Hollow Queen",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133129
+  },
+  "278616": {
+   "id": 278616,
+   "name": "Winterhide Cinch",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "waist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132492
+  },
+  "278655": {
+   "id": 278655,
+   "name": "Felclaw Gauntlets",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "hands",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132946
+  },
+  "278656": {
+   "id": 278656,
+   "name": "Snowrunners",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "feet",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132573
+  },
+  "278657": {
+   "id": 278657,
+   "name": "Deepwell Armguards",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "wrist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 133830
+  },
+  "278658": {
+   "id": 278658,
+   "name": "Crystalline Rampart",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "offhand",
+   "kind": "4.6",
+   "classes": 67,
+   "icon": 7869438
+  },
+  "278659": {
+   "id": 278659,
+   "name": "Webwoven Sash",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "waist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132496
+  },
+  "278660": {
+   "id": 278660,
+   "name": "Twin Fang Mantle",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "shoulder",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 135038
+  },
+  "278661": {
+   "id": 278661,
+   "name": "Hexcalibur",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.8",
+   "classes": 7,
+   "icon": 7816780
+  },
+  "278662": {
+   "id": 278662,
+   "name": "Garb of Endless Gleam",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132653
+  },
+  "278663": {
+   "id": 278663,
+   "name": "Cabochon-Stitched Leggings",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "legs",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 134646
+  },
+  "278664": {
+   "id": 278664,
+   "name": "Gallowsbough",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.10",
+   "classes": 1493,
+   "icon": 7816758
+  },
+  "278665": {
+   "id": 278665,
+   "name": "Riftbite",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.0",
+   "classes": 79,
+   "icon": 7816730
+  },
+  "278666": {
+   "id": 278666,
+   "name": "Crystalstring Hornbow",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "2.2",
+   "classes": 13,
+   "icon": 7816779
+  },
+  "278667": {
+   "id": 278667,
+   "name": "Sorrow's Reflection",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "2.19",
+   "classes": 400,
+   "icon": 7816757
+  },
+  "278668": {
+   "id": 278668,
+   "name": "The Tangleclaw",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.13",
+   "classes": 1101,
+   "icon": 134296
+  },
+  "278669": {
+   "id": 278669,
+   "name": "Blackmaw Chopper",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.1",
+   "classes": 71,
+   "icon": 7816778
+  },
+  "278670": {
+   "id": 278670,
+   "name": "Edge of Obsession",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.15",
+   "classes": 1501,
+   "icon": 7869437
+  },
+  "278671": {
+   "id": 278671,
+   "name": "Parallax",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.10",
+   "classes": 1493,
+   "icon": 135141
+  },
+  "278678": {
+   "id": 278678,
+   "name": "Drazhuul, Harvester of Empires",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.6",
+   "classes": 1031,
+   "icon": 135126
+  },
+  "278685": {
+   "id": 278685,
+   "name": "Armplates of Dominion",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "wrist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132616
+  },
+  "278913": {
+   "id": 278913,
+   "name": "Umbrinoth's Heart",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 134338
+  },
+  "278914": {
+   "id": 278914,
+   "name": "Crystalheart Skullcap",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 133116
+  },
+  "278915": {
+   "id": 278915,
+   "name": "Pauldrons of Shattered Summits",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 135058
+  },
+  "278916": {
+   "id": 278916,
+   "name": "Waistguard of Hidden Splendor",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132517
+  },
+  "278917": {
+   "id": 278917,
+   "name": "Drape of the Black March",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7699043
+  },
+  "278918": {
+   "id": 278918,
+   "name": "Gemcutter's Grips",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132951
+  },
+  "278919": {
+   "id": 278919,
+   "name": "Pulsewalker Boots",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "feet",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132548
+  },
+  "278920": {
+   "id": 278920,
+   "name": "Talusguard Legplates",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "legs",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 134584
+  },
+  "278921": {
+   "id": 278921,
+   "name": "Ring of Violet Diamonds",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133351
+  },
+  "278922": {
+   "id": 278922,
+   "name": "Legion Commander Mantle",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 135040
+  },
+  "278923": {
+   "id": 278923,
+   "name": "Grips of Tortured Worlds",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "hands",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132958
+  },
+  "278924": {
+   "id": 278924,
+   "name": "Mooncrusher Handguards",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132942
+  },
+  "278925": {
+   "id": 278925,
+   "name": "Skullforged Pauldrons",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 135096
+  },
+  "278926": {
+   "id": 278926,
+   "name": "Fallen World Girdle",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132490
+  },
+  "278927": {
+   "id": 278927,
+   "name": "Purified Loop",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133371
+  },
+  "278928": {
+   "id": 278928,
+   "name": "Manaflow Bracers",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "wrist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132611
+  },
+  "278929": {
+   "id": 278929,
+   "name": "Moonmist Mask",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "head",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 7731376
+  },
+  "278930": {
+   "id": 278930,
+   "name": "Stillwater Striders",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "feet",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132569
+  },
+  "278931": {
+   "id": 278931,
+   "name": "Breastplate of the Drowned Moon",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "chest",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132633
+  },
+  "278932": {
+   "id": 278932,
+   "name": "Undertow Legplates",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "legs",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 134686
+  },
+  "278933": {
+   "id": 278933,
+   "name": "Riptide Pendant",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133318
+  },
+  "278934": {
+   "id": 278934,
+   "name": "Dreadspun Legwraps",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "legs",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 134593
+  },
+  "278935": {
+   "id": 278935,
+   "name": "Scarletfang Vest",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "chest",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132715
+  },
+  "278936": {
+   "id": 278936,
+   "name": "Mask of the Dreadmother",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "head",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 133694
+  },
+  "278937": {
+   "id": 278937,
+   "name": "Flickerstep Treads",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132553
+  },
+  "278938": {
+   "id": 278938,
+   "name": "Venomclasp Gauntlets",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "hands",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132944
+  },
+  "278939": {
+   "id": 278939,
+   "name": "The Hanging Thread",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 136113
+  },
+  "278940": {
+   "id": 278940,
+   "name": "Circlet of Preserved Moments",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "head",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133076
+  },
+  "278941": {
+   "id": 278941,
+   "name": "Songwood Grasps",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132948
+  },
+  "278942": {
+   "id": 278942,
+   "name": "Gravesilk Mantle",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "shoulder",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 133732
+  },
+  "278943": {
+   "id": 278943,
+   "name": "Bracers of Elsewhere",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "wrist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132604
+  },
+  "278944": {
+   "id": 278944,
+   "name": "Waistguard of the Inexorable",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132523
+  },
+  "278945": {
+   "id": 278945,
+   "name": "The Uncertain Circle",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133363
+  },
+  "278946": {
+   "id": 278946,
+   "name": "Deepburn Mantle",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 135034
+  },
+  "278947": {
+   "id": 278947,
+   "name": "Hands of the Ancestors",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132941
+  },
+  "278948": {
+   "id": 278948,
+   "name": "Destructive Bindings",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "wrist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132600
+  },
+  "278951": {
+   "id": 278951,
+   "name": "Darklash Girdle",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "waist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132505
+  },
+  "278956": {
+   "id": 278956,
+   "name": "Doomseer Breastplate",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "chest",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132743
+  },
+  "278957": {
+   "id": 278957,
+   "name": "Buriza-Do Kyanon",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "2.18",
+   "classes": 13,
+   "icon": 7826351
+  },
+  "278958": {
+   "id": 278958,
+   "name": "Greatbear Legguards",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "legs",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 134594
+  },
+  "278959": {
+   "id": 278959,
+   "name": "Skyhowl Spaulder",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "shoulder",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 135042
+  },
+  "278960": {
+   "id": 278960,
+   "name": "Crown of the Blackmaw",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 133122
+  },
+  "278961": {
+   "id": 278961,
+   "name": "Earthshaker Sabatons",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "feet",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132585
+  },
+  "278962": {
+   "id": 278962,
+   "name": "Omenfur Pelt",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7699435
+  },
+  "278963": {
+   "id": 278963,
+   "name": "Totem of Elders",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "ranged",
+   "kind": "4.9",
+   "classes": 64,
+   "icon": 134920
+  },
+  "278964": {
+   "id": 278964,
+   "name": "Darlissa's Embrace",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "chest",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132658
+  },
+  "278965": {
+   "id": 278965,
+   "name": "Lover's Guile",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "waist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132514
+  },
+  "278966": {
+   "id": 278966,
+   "name": "Footpads of Secret Trysts",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "feet",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132537
+  },
+  "278967": {
+   "id": 278967,
+   "name": "Kilt of Eternal Devotion",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "legs",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 134660
+  },
+  "278968": {
+   "id": 278968,
+   "name": "Mantle of Desire",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "shoulder",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 135062
+  },
+  "278969": {
+   "id": 278969,
+   "name": "Idol of Primal Attraction",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "ranged",
+   "kind": "4.8",
+   "classes": 1024,
+   "icon": 134912
+  },
+  "278970": {
+   "id": 278970,
+   "name": "Legwraps of Gathering Flame",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "legs",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 134591
+  },
+  "278971": {
+   "id": 278971,
+   "name": "Gloves of Distant Self",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "hands",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132954
+  },
+  "278972": {
+   "id": 278972,
+   "name": "Hood of Fractured Halls",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "head",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 133126
+  },
+  "278973": {
+   "id": 278973,
+   "name": "Warhide Vest",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "chest",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132639
+  },
+  "278974": {
+   "id": 278974,
+   "name": "Dreadbound Sabatons",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "feet",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132582
+  },
+  "278975": {
+   "id": 278975,
+   "name": "Inverted Stopwatch",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 134377
+  },
+  "278976": {
+   "id": 278976,
+   "name": "Footpads of Final Judgment",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "feet",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132558
+  },
+  "278977": {
+   "id": 278977,
+   "name": "Nightwarden Bindings",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "wrist",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 7699543
+  },
+  "278978": {
+   "id": 278978,
+   "name": "Bracers of Unending Watch",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "wrist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132609
+  },
+  "278979": {
+   "id": 278979,
+   "name": "Warden's Resolve",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "chest",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132751
+  },
+  "278980": {
+   "id": 278980,
+   "name": "Hunter's Trophy",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133293
+  },
+  "278981": {
+   "id": 278981,
+   "name": "Signet of Darkhallow",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133358
+  },
+  "278985": {
+   "id": 278985,
+   "name": "Felbrand",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.7",
+   "classes": 399,
+   "icon": 135341
+  },
+  "278986": {
+   "id": 278986,
+   "name": "Defiance Waistcord",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "waist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132518
+  },
+  "278987": {
+   "id": 278987,
+   "name": "Doomwarden Spaulders",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 135047
+  },
+  "278988": {
+   "id": 278988,
+   "name": "Legionmaster's Handgrips",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "hands",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 7731375
+  },
+  "278989": {
+   "id": 278989,
+   "name": "Worldbreaker Belt",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "waist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 236902
+  },
+  "278990": {
+   "id": 278990,
+   "name": "Left Tusk of Umbrinoth",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 237378
+  },
+  "279024": {
+   "id": 279024,
+   "name": "Corrupted Chestguard of the Warden",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 1156,
+   "icon": 132625,
+   "token": "chest"
+  },
+  "279025": {
+   "id": 279025,
+   "name": "Corrupted Chestguard of the Sentinel",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 26,
+   "icon": 132625,
+   "token": "chest"
+  },
+  "279026": {
+   "id": 279026,
+   "name": "Corrupted Chestguard of the Harbinger",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 321,
+   "icon": 132625,
+   "token": "chest"
+  },
+  "279028": {
+   "id": 279028,
+   "name": "Corrupted Pauldrons of the Warden",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 1156,
+   "icon": 135053,
+   "token": "shoulder"
+  },
+  "279029": {
+   "id": 279029,
+   "name": "Corrupted Pauldrons of the Sentinel",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 26,
+   "icon": 135053,
+   "token": "shoulder"
+  },
+  "279030": {
+   "id": 279030,
+   "name": "Corrupted Pauldrons of the Harbinger",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 321,
+   "icon": 135053,
+   "token": "shoulder"
+  },
+  "279031": {
+   "id": 279031,
+   "name": "Corrupted Helm of the Warden",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 1156,
+   "icon": 133126,
+   "token": "head"
+  },
+  "279032": {
+   "id": 279032,
+   "name": "Corrupted Helm of the Sentinel",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 26,
+   "icon": 133126,
+   "token": "head"
+  },
+  "279033": {
+   "id": 279033,
+   "name": "Corrupted Helm of the Harbinger",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 321,
+   "icon": 133126,
+   "token": "head"
+  },
+  "279034": {
+   "id": 279034,
+   "name": "Corrupted Gloves of the Warden",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 1156,
+   "icon": 132961,
+   "token": "hands"
+  },
+  "279035": {
+   "id": 279035,
+   "name": "Corrupted Gloves of the Sentinel",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 26,
+   "icon": 132961,
+   "token": "hands"
+  },
+  "279036": {
+   "id": 279036,
+   "name": "Corrupted Gloves of the Harbinger",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 321,
+   "icon": 132961,
+   "token": "hands"
+  },
+  "279037": {
+   "id": 279037,
+   "name": "Corrupted Leggings of the Warden",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 1156,
+   "icon": 134693,
+   "token": "legs"
+  },
+  "279038": {
+   "id": 279038,
+   "name": "Corrupted Leggings of the Sentinel",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 26,
+   "icon": 134693,
+   "token": "legs"
+  },
+  "279039": {
+   "id": 279039,
+   "name": "Corrupted Leggings of the Harbinger",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 321,
+   "icon": 134693,
+   "token": "legs"
+  },
+  "279040": {
+   "id": 279040,
+   "name": "Corrupted Boots of the Warden",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 1156,
+   "icon": 132585,
+   "token": "feet"
+  },
+  "279041": {
+   "id": 279041,
+   "name": "Corrupted Boots of the Sentinel",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 26,
+   "icon": 132585,
+   "token": "feet"
+  },
+  "279042": {
+   "id": 279042,
+   "name": "Corrupted Boots of the Harbinger",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": null,
+   "kind": "15.0",
+   "classes": 321,
+   "icon": 132585,
+   "token": "feet"
+  },
+  "279047": {
+   "id": 279047,
+   "name": "Black Court Bindings",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "wrist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7583597
+  },
+  "279482": {
+   "id": 279482,
+   "name": "Mantle of Malignant Ascension",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "shoulder",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 135035
+  },
+  "279484": {
+   "id": 279484,
+   "name": "Shawl of the Seventh Vision",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "head",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133140
+  },
+  "279485": {
+   "id": 279485,
+   "name": "Gloves of Unbound Thought",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132993
+  },
+  "279486": {
+   "id": 279486,
+   "name": "Dynastic Breastplate",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "chest",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132748
+  },
+  "279487": {
+   "id": 279487,
+   "name": "Shoulders of the First Priestess",
+   "quality": 4,
+   "ilvl": 65,
+   "slot": "shoulder",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 135033
+  },
+  "279488": {
+   "id": 279488,
+   "name": "Nightsaber Leggings",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "legs",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 134602
+  },
+  "279489": {
+   "id": 279489,
+   "name": "Starcaller Cord",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "waist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132504
+  },
+  "279490": {
+   "id": 279490,
+   "name": "Vanguard Greathelm",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "head",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 133071
+  },
+  "279491": {
+   "id": 279491,
+   "name": "Stagspeaker Sash",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "waist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 132499
+  },
+  "279492": {
+   "id": 279492,
+   "name": "Boots of Gentle Rain",
+   "quality": 4,
+   "ilvl": 68,
+   "slot": "feet",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132535
+  },
+  "279493": {
+   "id": 279493,
+   "name": "Chillhowl's Dominion",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "hands",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132966
+  },
+  "279494": {
+   "id": 279494,
+   "name": "Vambraces of Echoing Stone",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "wrist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132603
+  },
+  "279495": {
+   "id": 279495,
+   "name": "Leggings of Overwhelming Power",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "legs",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 134612
+  },
+  "279496": {
+   "id": 279496,
+   "name": "Broodweaver's Sabatons",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "feet",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 132583
+  },
+  "279497": {
+   "id": 279497,
+   "name": "Warbelt of the Wildlord",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "waist",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132513
+  },
+  "279498": {
+   "id": 279498,
+   "name": "Locket of Forbidden Love",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "neck",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133292
+  },
+  "279499": {
+   "id": 279499,
+   "name": "Paradox Band",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133352
+  },
+  "279503": {
+   "id": 279503,
+   "name": "Talons of the Iron Raven",
+   "quality": 4,
+   "ilvl": 75,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132947
+  },
+  "280205": {
+   "id": 280205,
+   "name": "Cloak of Wild Majesty",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "back",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 133755
+  },
+  "280206": {
+   "id": 280206,
+   "name": "Abysswalker Greathammer",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "twohand",
+   "kind": "2.5",
+   "classes": 1091,
+   "icon": 7816733
+  },
+  "280207": {
+   "id": 280207,
+   "name": "Amalgamation Splitter",
+   "quality": 4,
+   "ilvl": 70,
+   "slot": "mainhand",
+   "kind": "2.0",
+   "classes": 79,
+   "icon": 135792
+  },
+  "280208": {
+   "id": 280208,
+   "name": "Bracers of the Unmade King",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "wrist",
+   "kind": "4.1",
+   "classes": 1503,
+   "icon": 7672593
+  },
+  "280209": {
+   "id": 280209,
+   "name": "Gloves of Stolen Divinity",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "hands",
+   "kind": "4.2",
+   "classes": 1103,
+   "icon": 132959
+  },
+  "280210": {
+   "id": 280210,
+   "name": "Ritualforged Breastplate",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "chest",
+   "kind": "4.3",
+   "classes": 71,
+   "icon": 132723
+  },
+  "280211": {
+   "id": 280211,
+   "name": "Bracers of Borrowed Power",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "wrist",
+   "kind": "4.4",
+   "classes": 3,
+   "icon": 7699052
+  },
+  "280212": {
+   "id": 280212,
+   "name": "Band of Fallen Ambition",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133427
+  },
+  "280213": {
+   "id": 280213,
+   "name": "Darkened Apotheosis Signet",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "finger",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 133387
+  },
+  "280573": {
+   "id": 280573,
+   "name": "Right Tusk of Umbrinoth",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 134229
+  },
+  "280603": {
+   "id": 280603,
+   "name": "Mossmane Groverunner",
+   "quality": 4,
+   "ilvl": 60,
+   "slot": null,
+   "kind": "15.5",
+   "classes": 1503,
+   "icon": 7949972
+  },
+  "291869": {
+   "id": 291869,
+   "name": "Wild God's Blessing",
+   "quality": 4,
+   "ilvl": 72,
+   "slot": "trinket",
+   "kind": "4.0",
+   "classes": 1503,
+   "icon": 666950
+  }
+ },
+ "tier": {
+  "head": {
+   "1": [
+    {
+     "id": 280904,
+     "name": "Helm of Glory"
+    },
+    {
+     "id": 280910,
+     "name": "Greathelm of Glory"
+    }
+   ],
+   "2": [
+    {
+     "id": 280930,
+     "name": "Justice Crown"
+    },
+    {
+     "id": 280936,
+     "name": "Justice Headpiece"
+    },
+    {
+     "id": 280937,
+     "name": "Justice Greathelm"
+    }
+   ],
+   "4": [
+    {
+     "id": 280898,
+     "name": "Wildstalker's Helm"
+    }
+   ],
+   "8": [
+    {
+     "id": 280877,
+     "name": "Grimstitch Mask"
+    }
+   ],
+   "16": [
+    {
+     "id": 280918,
+     "name": "Halo of Conviction"
+    },
+    {
+     "id": 280924,
+     "name": "Crown of Conviction"
+    }
+   ],
+   "64": [
+    {
+     "id": 280951,
+     "name": "Spiritcaller Helmet"
+    },
+    {
+     "id": 280957,
+     "name": "Spiritcaller Crown"
+    },
+    {
+     "id": 280963,
+     "name": "Spiritcaller Headdress"
+    }
+   ],
+   "128": [
+    {
+     "id": 280455,
+     "name": "Manaflare Crown"
+    }
+   ],
+   "256": [
+    {
+     "id": 280887,
+     "name": "Demonheart Skullcap"
+    }
+   ],
+   "1024": [
+    {
+     "id": 280977,
+     "name": "Grovekeeper Cover"
+    },
+    {
+     "id": 280986,
+     "name": "Grovekeeper Headdress"
+    },
+    {
+     "id": 280998,
+     "name": "Grovekeeper Cowl"
+    },
+    {
+     "id": 280992,
+     "name": "Grovekeeper Antlers"
+    }
+   ]
+  },
+  "shoulder": {
+   "1": [
+    {
+     "id": 280903,
+     "name": "Shoulders of Glory"
+    },
+    {
+     "id": 280909,
+     "name": "Pauldrons of Glory"
+    }
+   ],
+   "2": [
+    {
+     "id": 280929,
+     "name": "Justice Spaulders"
+    },
+    {
+     "id": 280935,
+     "name": "Justice Epaulets"
+    },
+    {
+     "id": 280942,
+     "name": "Justice Pauldrons"
+    }
+   ],
+   "4": [
+    {
+     "id": 280897,
+     "name": "Wildstalker's Spaulders"
+    }
+   ],
+   "8": [
+    {
+     "id": 280876,
+     "name": "Grimstitch Spaulders"
+    }
+   ],
+   "16": [
+    {
+     "id": 280917,
+     "name": "Pauldrons of Conviction"
+    },
+    {
+     "id": 280923,
+     "name": "Mantle of Conviction"
+    }
+   ],
+   "64": [
+    {
+     "id": 280944,
+     "name": "Spiritcaller Epaulets"
+    },
+    {
+     "id": 280956,
+     "name": "Spiritcaller Spaulders"
+    },
+    {
+     "id": 280962,
+     "name": "Spiritcaller Mantle"
+    }
+   ],
+   "128": [
+    {
+     "id": 280454,
+     "name": "Manaflare Mantle"
+    }
+   ],
+   "256": [
+    {
+     "id": 280882,
+     "name": "Demonheart Spaulders"
+    }
+   ],
+   "1024": [
+    {
+     "id": 280976,
+     "name": "Grovekeeper Pauldrons"
+    },
+    {
+     "id": 280987,
+     "name": "Grovekeeper Spaulders"
+    },
+    {
+     "id": 280999,
+     "name": "Grovekeeper Shoulderpads"
+    },
+    {
+     "id": 280993,
+     "name": "Grovekeeper Mantle"
+    }
+   ]
+  },
+  "chest": {
+   "1": [
+    {
+     "id": 280902,
+     "name": "Breastplate of Glory"
+    },
+    {
+     "id": 280908,
+     "name": "Chestguard of Glory"
+    }
+   ],
+   "2": [
+    {
+     "id": 280928,
+     "name": "Justice Breastplate"
+    },
+    {
+     "id": 280934,
+     "name": "Justice Tunic"
+    },
+    {
+     "id": 280941,
+     "name": "Justice Chestguard"
+    }
+   ],
+   "4": [
+    {
+     "id": 280896,
+     "name": "Wildstalker's Breastplate"
+    }
+   ],
+   "8": [
+    {
+     "id": 280879,
+     "name": "Grimstitch Chestpiece"
+    }
+   ],
+   "16": [
+    {
+     "id": 280912,
+     "name": "Robes of Conviction"
+    },
+    {
+     "id": 280919,
+     "name": "Garb of Conviction"
+    }
+   ],
+   "64": [
+    {
+     "id": 280950,
+     "name": "Spiritcaller Breastplate"
+    },
+    {
+     "id": 280955,
+     "name": "Spiritcaller Armor"
+    },
+    {
+     "id": 280961,
+     "name": "Spiritcaller Embrace"
+    }
+   ],
+   "128": [
+    {
+     "id": 280450,
+     "name": "Manaflare Robes"
+    }
+   ],
+   "256": [
+    {
+     "id": 280883,
+     "name": "Demonheart Robes"
+    }
+   ],
+   "1024": [
+    {
+     "id": 280974,
+     "name": "Grovekeeper Chestguard"
+    },
+    {
+     "id": 280988,
+     "name": "Grovekeeper Armor"
+    },
+    {
+     "id": 281000,
+     "name": "Grovekeeper Vest"
+    },
+    {
+     "id": 280994,
+     "name": "Grovekeeper Leathers"
+    }
+   ]
+  },
+  "hands": {
+   "1": [
+    {
+     "id": 280899,
+     "name": "Gauntlets of Glory"
+    },
+    {
+     "id": 280905,
+     "name": "Handguards of Glory"
+    }
+   ],
+   "2": [
+    {
+     "id": 280925,
+     "name": "Justice Gauntlets"
+    },
+    {
+     "id": 280931,
+     "name": "Justice Gloves"
+    },
+    {
+     "id": 280938,
+     "name": "Justice Handguards"
+    }
+   ],
+   "4": [
+    {
+     "id": 280893,
+     "name": "Wildstalker's Gauntlets"
+    }
+   ],
+   "8": [
+    {
+     "id": 280875,
+     "name": "Grimstitch Gloves"
+    }
+   ],
+   "16": [
+    {
+     "id": 280913,
+     "name": "Handguards of Conviction"
+    },
+    {
+     "id": 280920,
+     "name": "Gloves of Conviction"
+    }
+   ],
+   "64": [
+    {
+     "id": 280949,
+     "name": "Spiritcaller Gauntlets"
+    },
+    {
+     "id": 280952,
+     "name": "Spiritcaller Grips"
+    },
+    {
+     "id": 280958,
+     "name": "Spiritcaller Gloves"
+    }
+   ],
+   "128": [
+    {
+     "id": 280451,
+     "name": "Manaflare Gloves"
+    }
+   ],
+   "256": [
+    {
+     "id": 280888,
+     "name": "Demonheart Gloves"
+    }
+   ],
+   "1024": [
+    {
+     "id": 280965,
+     "name": "Grovekeeper Handguards"
+    },
+    {
+     "id": 280991,
+     "name": "Grovekeeper Gauntlets"
+    },
+    {
+     "id": 281003,
+     "name": "Grovekeeper Grips"
+    },
+    {
+     "id": 280997,
+     "name": "Grovekeeper Mitts"
+    }
+   ]
+  },
+  "legs": {
+   "1": [
+    {
+     "id": 280901,
+     "name": "Legplates of Glory"
+    },
+    {
+     "id": 280907,
+     "name": "Legguards of Glory"
+    }
+   ],
+   "2": [
+    {
+     "id": 280927,
+     "name": "Justice Leggings"
+    },
+    {
+     "id": 280933,
+     "name": "Justice Legplates"
+    },
+    {
+     "id": 280940,
+     "name": "Justice Legguards"
+    }
+   ],
+   "4": [
+    {
+     "id": 280895,
+     "name": "Wildstalker's Legguards"
+    }
+   ],
+   "8": [
+    {
+     "id": 280872,
+     "name": "Grimstitch Pants"
+    }
+   ],
+   "16": [
+    {
+     "id": 280915,
+     "name": "Leggings of Conviction"
+    },
+    {
+     "id": 280922,
+     "name": "Pants of Conviction"
+    }
+   ],
+   "64": [
+    {
+     "id": 280947,
+     "name": "Spiritcaller Pants"
+    },
+    {
+     "id": 280954,
+     "name": "Spiritcaller Leggings"
+    },
+    {
+     "id": 280960,
+     "name": "Spiritcaller Kilt"
+    }
+   ],
+   "128": [
+    {
+     "id": 280453,
+     "name": "Manaflare Pants"
+    }
+   ],
+   "256": [
+    {
+     "id": 280886,
+     "name": "Demonheart Leggings"
+    }
+   ],
+   "1024": [
+    {
+     "id": 280971,
+     "name": "Grovekeeper Legguards"
+    },
+    {
+     "id": 280989,
+     "name": "Grovekeeper Leggings"
+    },
+    {
+     "id": 281001,
+     "name": "Grovekeeper Trousers"
+    },
+    {
+     "id": 280995,
+     "name": "Grovekeeper Kilt"
+    }
+   ]
+  },
+  "feet": {
+   "1": [
+    {
+     "id": 280900,
+     "name": "Greaves of Glory"
+    },
+    {
+     "id": 280906,
+     "name": "Sabatons of Glory"
+    }
+   ],
+   "2": [
+    {
+     "id": 280926,
+     "name": "Justice Greaves"
+    },
+    {
+     "id": 280932,
+     "name": "Justice Treads"
+    },
+    {
+     "id": 280939,
+     "name": "Justice Sabatons"
+    }
+   ],
+   "4": [
+    {
+     "id": 280894,
+     "name": "Wildstalker's Greaves"
+    }
+   ],
+   "8": [
+    {
+     "id": 280878,
+     "name": "Grimstitch Boots"
+    }
+   ],
+   "16": [
+    {
+     "id": 280914,
+     "name": "Boots of Conviction"
+    },
+    {
+     "id": 280921,
+     "name": "Treads of Conviction"
+    }
+   ],
+   "64": [
+    {
+     "id": 280945,
+     "name": "Spiritcaller Greaves"
+    },
+    {
+     "id": 280953,
+     "name": "Spiritcaller Treads"
+    },
+    {
+     "id": 280959,
+     "name": "Spiritcaller Boots"
+    }
+   ],
+   "128": [
+    {
+     "id": 280452,
+     "name": "Manaflare Boots"
+    }
+   ],
+   "256": [
+    {
+     "id": 280889,
+     "name": "Demonheart Boots"
+    }
+   ],
+   "1024": [
+    {
+     "id": 280967,
+     "name": "Grovekeeper Boots"
+    },
+    {
+     "id": 280990,
+     "name": "Grovekeeper Treads"
+    },
+    {
+     "id": 281002,
+     "name": "Grovekeeper Stompers"
+    },
+    {
+     "id": 280996,
+     "name": "Grovekeeper Sandals"
+    }
+   ]
+  }
+ }
+}

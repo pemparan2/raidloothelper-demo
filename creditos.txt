@@ -1,0 +1,6 @@
+RaidLootHelper, demo. Proyecto de fans, sin relación con Blizzard Entertainment.
+
+- Rankings BiS y parte del loot: wowtbc.gg <https://wowtbc.gg>.
+- Loot por jefe: LibForeverLoot <https://github.com/Danpiel/LibForeverLoot> (MIT), que combina datos de AllTheThings (MIT), AtlasLoot Forever y Efficient Games <https://efficient.games> (EG Link, CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>).
+- Tablas e imágenes del cliente: wago.tools <https://wago.tools>. El arte y los nombres son de Blizzard Entertainment.
+- Tipografías Grenze y Alegreya Sans (SIL OFL).
