@@ -41,6 +41,12 @@ main:focus { outline: none; }
 .back::before { content: ''; display: inline-block; width: 0.5em; height: 0.5em; margin-right: 0.55em; border: solid currentColor; border-width: 0 0 2px 2px; rotate: 45deg; }
 .back:hover { color: var(--text); }
 
+.lang { justify-self: end; display: flex; border: 1px solid var(--line); border-radius: 5px; }
+.lang button { padding: 0.3rem 0.8rem; background: none; border: 0; border-radius: 4px; color: var(--quiet); font-size: 0.9375rem; }
+.lang button:hover { color: var(--text); }
+.lang [aria-pressed='true'] { background: var(--hover); color: var(--text); font-weight: 700; }
+.lang abbr { display: none; }
+
 #stage { flex: 1; width: 100%; max-width: 86rem; margin: auto; padding: 1rem clamp(1rem, 4vw, 2.5rem) 5rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(1.5rem, 4vh, 2.75rem); }
 .question { text-align: center; }
 .question h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem); line-height: 1.08; }
@@ -70,8 +76,10 @@ main:focus { outline: none; }
 
 @keyframes enter { from { opacity: 0; translate: 0 14px; } }
 @keyframes leave { to { opacity: 0; translate: 0 -10px; } }
-.question, .panel, .finder, .loot, .log, .week, .config, .actions { animation: enter 420ms var(--out) backwards; }
+.question, .enter, .panel, .finder, .loot, .log, .week, .config, .actions { animation: enter 420ms var(--out) backwards; }
 .leaving > * { animation: leave 150ms ease-in forwards; }
+.still, .still * { animation: none !important; }
+.enter { display: grid; gap: 0.9rem; justify-items: center; width: min(100%, 24rem); margin-inline: auto; }
 
 /* Pregunta al centro, lista a la derecha. Anclado arriba para que no salte cuando la lista crece. */
 #stage:has(> .split) { justify-content: flex-start; padding-top: clamp(1rem, 7vh, 4.5rem); }
@@ -80,6 +88,14 @@ main:focus { outline: none; }
 .panel { position: sticky; top: 1rem; display: flex; flex-direction: column; gap: 0.9rem; max-height: calc(100dvh - 2rem); padding: 1.25rem; background: var(--raised); border: 1px solid var(--line); border-radius: 6px; }
 .panel h2 { font-size: 1.5rem; line-height: 1.15; }
 .panel h3 { margin: 0.35rem 0 0.25rem; font-size: 1.125rem; }
+.list { display: flex; flex-direction: column; gap: 0.9rem; min-height: 0; }
+.details { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.5rem 0.75rem; padding-bottom: 0.9rem; border-bottom: 1px solid var(--line); }
+.details label { display: contents; }
+.details span { align-self: center; color: var(--quiet); }
+/* entero en la ventana desde que se abre la página, para tener a mano el botón de confirmar */
+.roster { max-height: calc(100dvh - 5rem - clamp(1rem, 7vh, 4.5rem)); }
+.when { display: inline-block; margin-top: 0.9rem; color: var(--quiet); font-size: 1.1875rem; }
+.when select { margin-left: 0.4rem; }
 .pips { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; }
 .pips i { height: 8px; border-radius: 2px; background: var(--hover); transition: background 200ms; }
 .scroll { overflow-y: auto; overscroll-behavior: contain; margin-right: -0.5rem; padding-right: 0.5rem; }
@@ -88,7 +104,7 @@ main:focus { outline: none; }
 .panel section .who { flex: 1; min-width: 0; line-height: 1.15; }
 .spec { flex: none; max-width: 8rem; color: var(--quiet); font-size: 0.9375rem; }
 select.spec { width: 7.25rem; padding: 0.1rem 0.2rem; background: transparent; border: 0; border-bottom: 1px dashed var(--line); border-radius: 0; }
-select.spec option, .config option { background: var(--raised); color: var(--text); }
+select.spec option, .config option, .details option, .when option { background: var(--raised); color: var(--text); }
 .x { flex: none; width: 1.75rem; height: 1.75rem; background: none; border: 0; border-radius: 4px; color: var(--quiet); font-size: 1.25rem; line-height: 1; }
 .x:hover { background: var(--hover); color: var(--text); }
 .fresh { animation: fresh 1.1s ease-out; }
@@ -153,6 +169,7 @@ li.quiet { padding: 0.75rem; text-align: center; }
 .people { margin: 0 -0.6rem; }
 .panel .people .person { --indent: calc(32px + 0.75rem); display: block; min-height: 0; padding: 0.55rem 0.6rem; border-radius: 5px; border: 1px solid transparent; cursor: pointer; transition: background 140ms; }
 .person:hover { background: var(--hover); }
+.panel .people .readonly { cursor: default; background: none; }
 .panel .people .chosen { background: var(--hover); border-color: var(--accent); }
 .pick { display: flex; align-items: flex-start; gap: 0.75rem; width: 100%; padding: 0; text-align: left; background: none; border: 0; }
 .pick .text { flex: 1; }
@@ -192,7 +209,10 @@ li.quiet { padding: 0.75rem; text-align: center; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; margin-bottom: 1.25rem; }
 .field { display: grid; gap: 0.3rem; align-content: start; }
 .field > span { font-weight: 500; }
-.config input, .config select, textarea { width: 100%; padding: 0.6rem 0.75rem; background: var(--raised); border: 1px solid var(--line); border-radius: 5px; }
+.config input, .config select, .details input, .details select, textarea { width: 100%; }
+.config input, .config select, .details input, .details select, .when select, textarea { padding: 0.6rem 0.75rem; color: var(--text); background: var(--raised); border: 1px solid var(--line); border-radius: 5px; }
+.details input, .details select { padding: 0.35rem 0.6rem; background: var(--ground); }
+.details input::placeholder { color: var(--quiet); opacity: 0.75; }
 textarea { display: block; margin-bottom: 0.9rem; resize: vertical; }
 .status { margin-top: 0.75rem; }
 .status:empty { display: none; }
@@ -213,11 +233,12 @@ pre { white-space: pre-wrap; color: var(--quiet); }
 
 @media (max-width: 900px) {
   .split { grid-template-columns: minmax(0, 1fr); }
-  .panel { position: static; max-height: none; }
+  .panel, .roster { position: static; max-height: none; }
   .scroll { max-height: 50dvh; }
 }
 @media (max-width: 560px) {
-  #bar { grid-template-columns: auto 1fr; } #bar > :last-child { display: none; } #bar p { text-align: right; }
+  #bar { grid-template-columns: auto 1fr auto; }
+  .lang span { display: none; } .lang abbr { display: inline; } .lang button { padding: 0.45rem 0.7rem; }
   #stage { justify-content: flex-start; }
   .cards { --w: 100%; } .art { aspect-ratio: 5 / 2; }
   .cards.many { display: grid; grid-template-columns: 1fr 1fr; } .many .art { aspect-ratio: 3 / 2; }

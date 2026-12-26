@@ -1,4 +1,10 @@
-export { send as api } from './transport.js';
+import { send } from './transport.js';
+import { date, explain, t } from './i18n.js';
+
+/** Pide algo a la API. Los errores salen en el idioma elegido. */
+export async function api(...args) {
+  try { return await send(...args); } catch (e) { throw new Error(explain(e.message), { cause: e }); }
+}
 
 /** h('button.card', { onclick }, 'texto', nodo) — crea DOM sin innerHTML, así los nombres nunca se interpretan como HTML. */
 export function h(tag, props, ...kids) {
@@ -18,7 +24,6 @@ export function h(tag, props, ...kids) {
 }
 
 export const say = (text) => { document.getElementById('live').textContent = text; };
-export const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 export const icon = (id, size = 40, cls = '') => h(`img.icon${cls}`, { src: `img/icons/${id}.webp`, alt: '', width: size, height: size, loading: 'lazy', onerror: (e) => e.target.classList.add('missing') });
 export const question = (text, note) => h('div.question', h('h1', text), note && h('p', note));
 
@@ -31,22 +36,20 @@ export function card({ title, note, image, emblem, badge, onclick, small }) {
 }
 export const cards = (items, cls = '') => h(`div.cards${cls}`, items.map((c, i) => { const el = card(c); el.style.setProperty('--i', i); return el; }));
 
-const day = new Intl.DateTimeFormat('es', { day: 'numeric', month: 'short' });
-export const lockoutLabel = (l) => `${day.format(new Date(l.start))} al ${day.format(new Date(l.end))}`;
-
-const clock = new Intl.DateTimeFormat('es', { hour: '2-digit', minute: '2-digit', hour12: false });
+export const lockoutLabel = (l) => t`${date(l.start)} al ${date(l.end)}`;
 /** "hoy a las 19:40", "el 23 dic a las 21:05" */
-export const when = (iso) => { const d = new Date(iso); return `${d.toDateString() === new Date().toDateString() ? 'hoy' : `el ${day.format(d)}`} a las ${clock.format(d)}`; };
+export const when = (iso) => { const at = date(iso, 'clock'); return new Date(iso).toDateString() === new Date().toDateString() ? t`hoy a las ${at}` : t`el ${date(iso)} a las ${at}`; };
 
+// En español, como todo el código: se muestran con t().
 export const SLOTS = {
   head: 'Cabeza', neck: 'Cuello', shoulder: 'Hombros', back: 'Espalda', chest: 'Pecho', wrist: 'Muñecas', hands: 'Manos', waist: 'Cintura',
   legs: 'Piernas', feet: 'Pies', finger: 'Anillo', trinket: 'Trinket', mainhand: 'Una mano', twohand: 'Dos manos', weapon: 'Arma', offhand: 'Mano secundaria', ranged: 'Distancia o reliquia',
 };
 const KIND = { '4.1': 'tela', '4.2': 'cuero', '4.3': 'malla', '4.4': 'placa', '4.6': 'escudo' };
 export function itemType(it) {
-  if (it.token) return `Token de ${SLOTS[it.token].toLowerCase()}`;
-  if (it.rewards) return 'Se canjea por una recompensa';
-  if (!it.slot) return it.kind.startsWith('9.') ? 'Receta' : it.kind.startsWith('1.') ? 'Bolsa' : 'No equipable';
-  return [SLOTS[it.slot], it.slot !== 'back' && KIND[it.kind]].filter(Boolean).join(', ');
+  if (it.token) return t`Token de ${t(SLOTS[it.token]).toLowerCase()}`;
+  if (it.rewards) return t`Se canjea por una recompensa`;
+  if (!it.slot) return it.kind.startsWith('9.') ? t`Receta` : it.kind.startsWith('1.') ? t`Bolsa` : t`No equipable`;
+  return [SLOTS[it.slot], it.slot !== 'back' && KIND[it.kind]].filter(Boolean).map((x) => t(x)).join(', ');
 }
 export const ROLE = { tank: 'Tanque', healer: 'Healer', dps: 'DPS' };

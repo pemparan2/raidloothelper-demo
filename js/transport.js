@@ -3,6 +3,7 @@
 import { createApi } from '../lib/api.js';
 import { ApiError, RULESETS } from '../lib/blizzard.js';
 import seed from '../data/seed.json' with { type: 'json' };
+import { t } from './i18n.js';
 import { h } from './ui.js';
 
 const KEY = `rlh-demo-${seed.id}-`;
@@ -44,7 +45,11 @@ export async function send(method, url, body) {
   return structuredClone(await api(method, url, body && structuredClone(body)));
 }
 
-document.body.append(h('footer.demo', 'Demo: los cambios quedan solo en este navegador. ', h('button.link', { type: 'button', onclick: () => {
+const footer = h('footer.demo');
+function restart() {
   try { for (const k of Object.keys(localStorage)) if (k.startsWith('rlh-demo-')) localStorage.removeItem(k); } catch { /* nada que borrar */ }
   location.href = document.baseURI;
-} }, 'Empezar de nuevo'), h('a', { href: 'creditos.txt' }, 'Créditos')));
+}
+const drawFooter = () => footer.replaceChildren(t`Demo: los cambios quedan solo en este navegador.`, ' ', h('button.link', { type: 'button', onclick: restart }, t`Empezar de nuevo`), h('a', { href: 'creditos.txt' }, t`Créditos`));
+drawFooter(); document.body.append(footer);
+window.addEventListener('rlh:lang', drawFooter);

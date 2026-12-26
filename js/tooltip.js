@@ -1,3 +1,4 @@
+import { number, t } from './i18n.js';
 import { h, SLOTS } from './ui.js';
 
 // Ficha de un ítem al pasar el mouse (o al enfocarlo con el teclado o tocarlo) sobre cualquier elemento marcado con withTip().
@@ -6,7 +7,6 @@ const KIND = {
   '2.0': 'hacha', '2.1': 'hacha', '2.2': 'arco', '2.3': 'arma de fuego', '2.4': 'maza', '2.5': 'maza', '2.6': 'arma de asta', '2.7': 'espada', '2.8': 'espada',
   '2.10': 'bastón', '2.13': 'arma de puño', '2.15': 'daga', '2.16': 'arrojadiza', '2.18': 'ballesta', '2.19': 'varita',
 };
-const number = new Intl.NumberFormat('es', { maximumFractionDigits: 2 });
 // '+' + número + texto. Los que terminan en % van pegados al número.
 const STAT = {
   strength: 'Fuerza', agility: 'Agilidad', stamina: 'Aguante', intellect: 'Intelecto', spirit: 'Espíritu',
@@ -19,18 +19,18 @@ const STAT = {
 const WHEN = { equip: 'Equip', use: 'Use', hit: 'Chance on hit' };
 
 function sheet(c) {
-  const stats = c.stats ?? {}, lines = Object.keys(STAT).filter((k) => stats[k]).map((k) => h('p', `+${number.format(stats[k])}${STAT[k][0] === '%' ? '' : ' '}${STAT[k]}`));
-  const type = [SLOTS[c.slot], KIND[c.kind]].filter(Boolean).join(', '), empty = c.slot && !lines.length && !stats.armor && !c.damage && !c.effects?.length;
+  const stats = c.stats ?? {}, lines = Object.keys(STAT).filter((k) => stats[k]).map((k) => h('p', `+${number(stats[k], 2)}${STAT[k][0] === '%' ? '' : ' '}${t(STAT[k])}`));
+  const type = [SLOTS[c.slot], KIND[c.kind]].filter(Boolean).map((x) => t(x)).join(', '), empty = c.slot && !lines.length && !stats.armor && !c.damage && !c.effects?.length;
   return [
     h('p.name', c.name),
-    h('p.quiet', [type, c.ilvl && `nivel ${c.ilvl}`].filter(Boolean).join(', ')),
-    c.damage && h('p', `${c.damage} de daño, velocidad ${number.format(c.speed)}${stats.weapon_dps ? ` (${number.format(stats.weapon_dps)} por segundo)` : ''}`),
-    stats.armor && h('p', `${number.format(stats.armor)} de armadura`),
+    h('p.quiet', [type, c.ilvl && t`nivel ${c.ilvl}`].filter(Boolean).join(', ')),
+    c.damage && h('p', t`${c.damage} de daño, velocidad ${number(c.speed, 2)}`, stats.weapon_dps && ` ${t`(${number(stats.weapon_dps, 2)} por segundo)`}`),
+    stats.armor && h('p', t`${number(stats.armor, 2)} de armadura`),
     lines,
-    c.enchant && h('p.good', `Encantamiento: ${c.enchant}`),
+    c.enchant && h('p.good', t`Encantamiento: ${c.enchant}`),
     c.effects?.map(([on, text]) => h('p.good', `${WHEN[on]}: ${text}`)),
     c.set && h('div.set', h('p', c.set.name), c.set.bonus.map(([n, text]) => h('p.quiet', `(${n}) ${text}`))),
-    empty && h('p.quiet', 'Sus estadísticas todavía no están publicadas.'),
+    empty && h('p.quiet', t`Sus estadísticas todavía no están publicadas.`),
   ].flat().filter(Boolean);
 }
 
